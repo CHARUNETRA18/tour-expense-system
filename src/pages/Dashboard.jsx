@@ -14,7 +14,7 @@ export default function Dashboard() {
         </div>
 
         <div className="stat">
-          <h4>Total Spent</h4>
+          <h4>Total Spent</h4>   {/* ✅ CHANGED HERE */}
           <p>₹{totalSpent}</p>
         </div>
 
