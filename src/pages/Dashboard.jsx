@@ -10,17 +10,17 @@ export default function Dashboard() {
       <div className="grid">
         <div className="stat">
           <h4>Total Cash</h4>
-          ₹{totalCash}
+          <p>₹{totalCash}</p>
         </div>
 
         <div className="stat">
-          <h4>Expenses</h4>
-          ₹{totalSpent}
+          <h4>Total Spent</h4>
+          <p>₹{totalSpent}</p>
         </div>
 
         <div className="stat">
           <h4>Remaining</h4>
-          ₹{remaining}
+          <p>₹{remaining}</p>
         </div>
       </div>
     </div>
